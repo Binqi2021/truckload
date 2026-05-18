@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Claude Code
+.claude/
+
+# Results (simulation outputs)
+demo/results/
+
+# Secrets
+demo/server/config/config.json
+
+# Large data files
+demo/server/data/cargo_dataset.jsonl
+demo/server/data/drivers.json
+
+# large local data files
+demo/server/data/cargo_dataset.jsonl
+demo/server/data/drivers.json
+demo/server/data/*.jsonl
+demo/server/data/*.json

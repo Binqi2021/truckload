@@ -1,0 +1,26 @@
+[
+  {
+    "driver_id": "L3_D01",
+    "name": "测试司机A",
+    "vehicle_no": "粤A00001",
+    "truck_length": "9.6米",
+    "cost_per_km": 1.5,
+    "current_lat": 22.54,
+    "current_lng": 114.06,
+    "completed_order_count": 0,
+    "preferences": []
+  },
+  {
+    "driver_id": "L3_D02",
+    "name": "测试司机B",
+    "vehicle_no": "沪B00002",
+    "truck_length": "4.2米",
+    "cost_per_km": 1.2,
+    "current_lat": 31.23,
+    "current_lng": 121.47,
+    "completed_order_count": 0,
+    "preferences": [
+      {"content": "不接「化学品」货源品类", "penalty_amount": 100}
+    ]
+  }
+]

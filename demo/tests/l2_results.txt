@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.12, pytest-9.0.3, pluggy-1.6.0 -- /Users/hunter/projects/truckload/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/hunter/projects/truckload
+collecting ... collected 14 items
+
+demo/tests/test_decision_scenario.py::test_take_order PASSED             [  7%]
+demo/tests/test_decision_scenario.py::test_wait PASSED                   [ 14%]
+demo/tests/test_decision_scenario.py::test_reposition PASSED             [ 21%]
+demo/tests/test_decision_scenario.py::test_invalid_cargo_id_not_rejected PASSED [ 28%]
+demo/tests/test_decision_scenario.py::test_invalid_json_raises PASSED    [ 35%]
+demo/tests/test_decision_scenario.py::test_all_cargo_filtered_by_forbidden PASSED [ 42%]
+demo/tests/test_decision_scenario.py::test_partial_cargo_filtered PASSED [ 50%]
+demo/tests/test_decision_scenario.py::test_no_filter_all_pass PASSED     [ 57%]
+demo/tests/test_decision_scenario.py::test_query_elapsed_minutes PASSED  [ 64%]
+demo/tests/test_decision_scenario.py::test_no_time_progress PASSED       [ 71%]
+demo/tests/test_decision_scenario.py::test_prompt_cargo_candidates_fields PASSED [ 78%]
+demo/tests/test_decision_scenario.py::test_prompt_driver_constraints PASSED [ 85%]
+demo/tests/test_decision_scenario.py::test_prompt_note_contains_stats PASSED [ 92%]
+demo/tests/test_decision_scenario.py::test_prompt_driver_status_fields PASSED [100%]
+
+============================== 14 passed in 0.09s ==============================
